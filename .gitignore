@@ -1,0 +1,17 @@
+# Nunca subir claves ni certificados de ARCA a GitHub
+arca/
+*.key
+*.pfx
+*.crt
+*.csr
+SECRET_*
+
+# Copias de seguridad / archivos viejos
+index-anterior*.html
+index-antes-*.html
+*.bak
+Logostylus.png
+
+# Windows
+Thumbs.db
+desktop.ini
